@@ -84,6 +84,9 @@ nav.links a:hover{ color:var(--text); background:var(--surface-2); }
 .blob-1{ width:380px; height:380px; background:var(--blue); opacity:.22; top:-120px; right:-120px; animation-delay:0s;}
 .blob-2{ width:300px; height:300px; background:var(--teal); opacity:.2; bottom:-100px; left:-100px; animation-delay:-4s;}
 @keyframes float{ 0%,100%{ transform:translateY(0) translateX(0) scale(1);} 50%{ transform:translateY(-26px) translateX(18px) scale(1.06);} }
+  /* Photo d'accueil au niveau du nom */
+.hero-grid .photo-ring{ align-self:start; margin-top:-12px; }
+@media (max-width:860px){ .hero{ padding-top:100px; } .hero-grid .photo-ring{ margin:0 auto; } }
 
 .hero-grid{ display:grid; grid-template-columns:170px 1fr; gap:36px; align-items:center; }
 .photo-ring{ position:relative; width:178px; height:178px; border-radius:50%; padding:5px;

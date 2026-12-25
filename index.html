@@ -382,6 +382,7 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
   <div class="nav-inner">
     <a href="#top" class="brand">Luc&nbsp;Zinzinhedo</a>
     <nav class="links">
+      <a href="#distinctions" data-i18n="nav_distinctions">Distinction</a>
       <a href="#experience" data-i18n="nav_experience">Expérience</a>
       <a href="#formation" data-i18n="nav_formation">Formation</a>
       <a href="#conferences" data-i18n="nav_conferences">Conférences</a>
@@ -407,6 +408,7 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav">
+    <a href="#distinctions" data-i18n="nav_distinctions">Distinction</a>
     <a href="#experience" data-i18n="nav_experience">Expérience</a>
     <a href="#formation" data-i18n="nav_formation">Formation</a>
     <a href="#conferences" data-i18n="nav_conferences">Conférences</a>
@@ -448,6 +450,21 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
         <div class="stat-cell acc-blue"><div class="num" data-count="3">0</div><div class="lbl" data-i18n="stat_pub">Travaux scientifiques</div></div>
         <div class="stat-cell acc-orange"><div class="num" data-count="2">0</div><div class="lbl" data-i18n="stat_deg">Diplômes académiques</div></div>
         <div class="stat-cell acc-teal"><div class="num" data-count="6">0</div><div class="lbl" data-i18n="stat_conf">Conférences et séminaires</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DISTINCTION -->
+  <section id="distinctions">
+    <div class="wrap">
+      <h2 class="section-title reveal" data-i18n="title_distinctions">Distinction</h2>
+      <div class="distinction-card acc-orange reveal" style="background:var(--acc-soft);">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15a6 6 0 100-12 6 6 0 000 12z"/><path d="M8.2 13.9L7 22l5-3 5 3-1.2-8.1"/></svg>
+        <div>
+          <div class="t" data-i18n="dist_title">2ᵉ prix (en équipe), Hackathon BWAI 2026</div>
+          <div class="s" data-i18n="dist_sub2">Défi lancé par la Chambre de Commerce et d'Industrie du Bénin (CCIB) · nov. 2026</div>
+          <p style="margin-top:10px;" data-i18n="dist_desc">Solution d'IA pour automatiser la facturation des PME béninoises : extraction des données de commande depuis des bons de livraison, SMS et messages WhatsApp (texte et audio), validation par le comptable, puis génération automatique de la facture.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -593,6 +610,16 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
 
       <div class="attestation-grid reveal stagger" id="attestationGrid">
         <!-- ATTESTATIONS : le data-pdf de chaque canvas pointe maintenant vers le MÊME fichier que le href, dans certif/ -->
+        <a class="attestation-card acc-blue" href="certif/Attestation_CSI-UNA_2026.pdf" target="_blank" rel="noopener">
+          <div class="attestation-preview">
+            <div class="attestation-fallback-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3v4a1 1 0 001 1h4"/><path d="M17 21H7a2 2 0 01-2-2V5a2 2 0 012-2h7l5 5v11a2 2 0 01-2 2z"/><path d="M9 13h6M9 17h6"/></svg></div>
+            <canvas class="attestation-canvas" data-pdf="certif/Attestation_CSI-UNA_2026.pdf"></canvas>
+          </div>
+          <span class="attestation-ext">PDF</span>
+          <div class="attestation-body">
+            <h4 data-i18n="att7_title">Attestation de communication · CSI-UNA 2026</h4>
+          </div>
+        </a>
         <a class="attestation-card acc-blue" href="certif/Accept_your_Certificate_of_Completion_Aca.pdf" target="_blank" rel="noopener">
           <div class="attestation-preview">
             <div class="attestation-fallback-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14 3v4a1 1 0 001 1h4"/><path d="M17 21H7a2 2 0 01-2-2V5a2 2 0 012-2h7l5 5v11a2 2 0 01-2 2z"/><path d="M9 13h6M9 17h6"/></svg></div>
@@ -752,10 +779,10 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
       </div>
 
       <div class="gallery-grid reveal stagger" id="galleryGrid">
-        <div class="gallery-slot featured" onclick="openLightbox('image/bwai2026-trophee.jpeg')"><img src="image/WhatsApp Image 2026-12-24 at 19.57.52.jpeg" alt="Trophée du 2e prix, Hackathon BWAI 2026"><span class="prize-tag" data-i18n="prize_tag">🏆 2ᵉ prix · Hackathon BWAI 2026</span></div>
-        <div class="gallery-slot acc-blue" onclick="openLightbox('image/bwai2026-remise-prix.jpeg')"><img src="image/WhatsApp Image 2026-12-24 at 19.57.51.jpeg" alt="Remise du prix BWAI 2026" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">bwai2026-remise-prix.jpeg</span></div>
-        <div class="gallery-slot acc-blue" onclick="openLightbox('image/bwai-presentation.jpeg')"><img src="image/i1_n.jpg.jpeg" alt="Intervention au Benin Workshop on AI" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">bwai-presentation.jpeg</span></div>
-        <div class="gallery-slot acc-blue" onclick="openLightbox('image/presentation-scientifique.jpeg')"><img src="image/i2_n.jpg.jpeg" alt="Présentation scientifique" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">presentation-scientifique.jpeg</span></div>
+        <div class="gallery-slot featured" onclick="openLightbox('image/WhatsApp Image 2026-12-24 at 19.57.52.jpeg')"><img src="image/WhatsApp Image 2026-12-24 at 19.57.52.jpeg" alt="Trophée du 2e prix, Hackathon BWAI 2026"><span class="prize-tag" data-i18n="prize_tag">🏆 2ᵉ prix · Hackathon BWAI 2026</span></div>
+        <div class="gallery-slot acc-blue" onclick="openLightbox('image/WhatsApp Image 2026-12-24 at 19.57.51.jpeg')"><img src="image/WhatsApp Image 2026-12-24 at 19.57.51.jpeg" alt="Remise du prix BWAI 2026" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">bwai2026-remise-prix.jpeg</span></div>
+        <div class="gallery-slot acc-blue" onclick="openLightbox('image/i1_n.jpg.jpeg')"><img src="image/i1_n.jpg.jpeg" alt="Intervention au Benin Workshop on AI" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">bwai-presentation.jpeg</span></div>
+        <div class="gallery-slot acc-blue" onclick="openLightbox('image/i2_n.jpg.jpeg')"><img src="image/i2_n.jpg.jpeg" alt="Présentation scientifique" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">presentation-scientifique.jpeg</span></div>
         <div class="gallery-slot acc-blue" onclick="openLightbox('image/IMG-20240920-WA0564.jpg.jpeg')"><img src="image/IMG-20240920-WA0564.jpg.jpeg" alt="Photo galerie 1" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">IMG-20240920-WA0564.jpg.jpeg</span></div>
         <div class="gallery-slot acc-orange" onclick="openLightbox('image/IMG-20240920-WA0434.jpg.jpeg')"><img src="image/IMG-20240920-WA0434.jpg.jpeg" alt="Photo galerie 2" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">IMG-20240920-WA0434.jpg.jpeg</span></div>
         <div class="gallery-slot acc-teal" onclick="openLightbox('image/IMG-20260520-WA0185.jpg.jpeg')"><img src="image/IMG-20260520-WA0185.jpg.jpeg" alt="Photo galerie 3" onerror="this.closest('.gallery-slot').classList.add('empty')"><span class="gallery-tag">IMG-20260520-WA0185.jpg.jpeg</span></div>
@@ -845,6 +872,12 @@ footer{ border-top:1px solid var(--line); padding:40px 0; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 const translations = {
+  nav_distinctions:{"fr": "Distinction", "en": "Award"},
+  title_distinctions:{"fr": "Distinction", "en": "Award"},
+  dist_title:{"fr": "2ᵉ prix (en équipe), Hackathon BWAI 2026", "en": "2nd Prize (team), BWAI 2026 Hackathon"},
+  dist_sub2:{"fr": "Défi lancé par la Chambre de Commerce et d'Industrie du Bénin (CCIB) · nov. 2026", "en": "Challenge set by the Benin Chamber of Commerce and Industry (CCIB) · Nov. 2026"},
+  dist_desc:{"fr": "Solution d'IA pour automatiser la facturation des PME béninoises : extraction des données de commande depuis des bons de livraison, SMS et messages WhatsApp (texte et audio), validation par le comptable, puis génération automatique de la facture.", "en": "AI solution to automate invoicing for Beninese SMEs: order data extraction from delivery slips, SMS and WhatsApp messages (text and audio), validation by the accountant, then automatic invoice generation."},
+  att7_title:{"fr": "Attestation de communication · CSI-UNA 2026", "en": "Certificate of presentation · CSI-UNA 2026"},
   stat_conf:{fr:"Conférences et séminaires",en:"Conferences and seminars"},
   prize_tag:{fr:"🏆 2ᵉ prix · Hackathon BWAI 2026",en:"🏆 2nd Prize · BWAI 2026 Hackathon"},
   nav_formation:{fr:"Formation",en:"Education"},
